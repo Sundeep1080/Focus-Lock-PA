@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Detects which app is open so Focus Lock can block it, enforce time limits, and tap Play for scheduled music. Screen data from this service never leaves your phone.</string>
+</resources>
